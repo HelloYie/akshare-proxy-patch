@@ -166,4 +166,4 @@ akshare_proxy_patch.uninstall_patch()
 
 如使用时遇到问题，或对插件有什么意见或建议，可进群交流：
 
-![P0KLqTzRuM3x7N1DkVYuK5YdTDyD8SRo.webp](https://cdn.nodeimage.com/i/P0KLqTzRuM3x7N1DkVYuK5YdTDyD8SRo.webp)
+![tpJnL1cIMqY8z5KmIcUKZZR289ZlBWLh.webp](https://cdn.nodeimage.com/i/tpJnL1cIMqY8z5KmIcUKZZR289ZlBWLh.webp)
